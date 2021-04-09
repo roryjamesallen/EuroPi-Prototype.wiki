@@ -2,10 +2,10 @@
 
 This table gives an overview about the function for each pin of the EuroPi.
 
-The Pin No refers to the number from 1 to 40 assigned to each pin on the Pico board on the pinout given.
-GP No refers to the General Purpose Input Output number of each pin (if relevant).
-Name refers to the name given on the pinout, it can also be a GPIO pin, so they are independent from each other.
-PCB code is the code given to each pin as it is routed on the PCB, for example DJ2 is Digital Jack 2, and goes from Pin 27, which is GPIO 21.
+The Pin No refers to the number from 1 to 40 assigned to each pin on the Pico board on the pinout given.  
+GP No refers to the General Purpose Input Output number of each pin (if relevant).  
+Name refers to the name given on the pinout, it can also be a GPIO pin, so they are independent from each other.  
+PCB code is the code given to each pin as it is routed on the PCB, for example DJ2 is Digital Jack 2, and goes from Pin 27, which is GPIO 21.  
 The Function column is simply a brief description of the pin's use in the module.
 
 | Pin No | GP No | Name      | PCB Code   | Function                       |
