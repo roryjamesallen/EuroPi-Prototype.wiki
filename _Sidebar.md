@@ -6,3 +6,4 @@
 ### [Expansion Headers](https://github.com/roryjamesallen/EuroPi/wiki/Expansion-Headers)
 ### [RPi Pico Connections](https://github.com/roryjamesallen/EuroPi/wiki/Pin-Values) 
 ### [Pass-Through Header](https://github.com/roryjamesallen/EuroPi/wiki/The-Pass-through-Header)
+### [Achieving (mock) Analogue](https://github.com/roryjamesallen/EuroPi/wiki/Achieving-(mock)-Analogue)
