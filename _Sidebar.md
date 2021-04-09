@@ -5,3 +5,4 @@
 ### [PCB Explanation Introduction](https://github.com/roryjamesallen/EuroPi/wiki/PCB-Explanation-Introduction)  
 ### [Expansion Headers](https://github.com/roryjamesallen/EuroPi/wiki/Expansion-Headers)
 ### [RPi Pico Connections](https://github.com/roryjamesallen/EuroPi/wiki/Pin-Values) 
+### [Pass-Through Header](https://github.com/roryjamesallen/EuroPi/wiki/The-Pass-through-Header)
