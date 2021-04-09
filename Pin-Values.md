@@ -1,6 +1,7 @@
 # Pin Values
 
 This table gives an overview about the function for each pin of the EuroPi.
+
 The Pin No refers to the number from 1 to 40 assigned to each pin on the Pico board on the pinout given.
 GP No refers to the General Purpose Input Output number of each pin (if relevant).
 Name refers to the name given on the pinout, it can also be a GPIO pin, so they are independent from each other.
