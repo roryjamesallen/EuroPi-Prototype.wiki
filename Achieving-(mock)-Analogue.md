@@ -9,3 +9,5 @@ However, this method has some big limitations, the first being that it's not eve
 The second limitation is almost the same as the first, and relates to the slew rate. It is that FM synthesis CV outputs are very difficult to achieve if they are anywhere near audio rates.  
 
 Despite these drawbacks, they do allow an incredibly cheap board to allow users to output CV (with careful tuning even 1V/Oct) from a microcontroller that would otherwise be incapable, and of course if you really need audio DAC, you can still use an I2C device on one of the expansion headers
+
+![board](https://i.imgur.com/IzZPh0C.jpg)
