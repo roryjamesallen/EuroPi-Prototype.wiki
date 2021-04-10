@@ -4,6 +4,8 @@ There are 4 expansion headers on the board, each carrying 2 data pins, 3.3V, and
  
 The first, and in my opinion the most useful, is I2C. I like this protocol, because there are already so many expansion and sensor boards for it, so it would take very little effort (nothing more than mounting one behind a panel and connecting it at the back) to add for example a display, or even a fully fledged audio processor to the EuroPi, and have your program control it.  
 
+![i2c](https://i.imgur.com/xcfr7aL.png)
+
 The second protocol is UART. This one will potentially allow external USB expansions, so think USB MIDI to CV, or even syncing your rack to your DAW.  
 
 The third is plain old GPIO. You could use the two data pins as two separate channels, either digital, PWM, or filtered PWM (faux analogue).  
