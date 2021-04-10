@@ -1,1 +1,0 @@
-![Header Image](https://i.imgur.com/9UCUS4R.png)
