@@ -8,7 +8,7 @@ The first, and in my opinion the most useful, is I2C. I like this protocol, beca
 
 The second protocol is UART. This one will potentially allow external USB expansions, so think USB MIDI to CV, or even syncing your rack to your DAW.  
 
-The third is plain old GPIO. You could use the two data pins as two separate channels, either digital, PWM, or filtered PWM (faux analogue).  
+The third is plain old GPIO. You could use the two data pins as two separate channels, either digital, PWM, or filtered PWM ([faux analogue](https://github.com/roryjamesallen/EuroPi/wiki/Achieving-(mock)-Analogue)).  
 
 The headers use 2mm pitch, rather than the 2.54 (0.1") headers found elsewhere on the board. This isn't just a space saving tactic, it allows the standard JST PH connectors that come pre-wired on many I2C devices to be connected right out of the box.
 
