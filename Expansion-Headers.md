@@ -12,4 +12,6 @@ The third is plain old GPIO. You could use the two data pins as two separate cha
 
 The headers use 2mm pitch, rather than the 2.54 (0.1") headers found elsewhere on the board. This isn't just a space saving tactic, it allows the standard JST PH connectors that come pre-wired on many I2C devices to be connected right out of the box.
 
-Although there are 4 headers, the Pico is only capable of 2 I2C and 2 UART channels simultaneously, so you will have to pick the expansions carefully. Unfortunately this hardware limitation is one of the downsides of keeping the project so affordable.
+![jst ph](https://i.imgur.com/FnysJ8i.jpg)
+
+Although there are 4 headers, the Pico is only capable of 2 I2C and 2 UART channels simultaneously, so you will have to pick the expansions carefully (although if your I2C devices all use different addresses then you could potentially have up to 127 connected). Unfortunately this hardware limitation is one of the downsides of keeping the project so affordable.
