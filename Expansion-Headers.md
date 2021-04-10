@@ -1,3 +1,4 @@
+![expanders](https://i.imgur.com/V07sFXB.png)
 
 There are 4 expansion headers on the board, each carrying 2 data pins, 3.3V, and Ground, and they can each be used with essentially 3 different protocols.  
  
