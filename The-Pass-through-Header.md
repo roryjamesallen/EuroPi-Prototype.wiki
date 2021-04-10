@@ -1,4 +1,6 @@
-The pass-through header is an 8 way 2 row header with 2.54mm pitch, which is used to route connections between the two stacked PCBs. It routes the 4 digital outputs, 4 analogue outputs, 2 knob inputs, and 2 button inputs, as well as 3.3V and Ground lines used for the knobs to act as potentiometers.  
+The pass-through header is an 8 way 2 row header with 2.54mm pitch, which is used to route connections between the two stacked PCBs. It routes the 4 digital outputs, 4 analogue outputs, 2 knob inputs, and 2 button inputs, as well as 3.3V and Ground lines used for the knobs to act as potentiometers. 
+
+![16pin](https://i.imgur.com/vp92FId.jpg) 
 
 The header not only allows the signals to be routed efficiently, but also provides a lot of physical support for the PCBs as they are held together.  
 
