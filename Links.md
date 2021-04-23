@@ -8,6 +8,8 @@ Here is a comprehensive list of any link to do with the EuroPi project, includin
 
 ## Personal
 
+[Allen Synthesis Website](http://www.allensynthesis.co.uk/)
+
 * [Rory Allen Design Instagram ](https://www.instagram.com/roryallendesign/)
 
 * [Allen Synthesis YouTube Channel](https://www.youtube.com/channel/UCgDdCfvDkMtXMj8IqmJqsSw)
