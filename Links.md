@@ -8,7 +8,9 @@ Here is a comprehensive list of any link to do with the EuroPi project, includin
 
 ## Personal
 
-[Allen Synthesis Website](http://www.allensynthesis.co.uk/)
+* [Allen Synthesis Mailing List](https://gmail.us1.list-manage.com/subscribe/post?u=73fea0483454d0110f8653a2e&amp;id=08b1eabb05)
+
+* [Allen Synthesis Website](http://www.allensynthesis.co.uk/)
 
 * [Rory Allen Design Instagram ](https://www.instagram.com/roryallendesign/)
 
