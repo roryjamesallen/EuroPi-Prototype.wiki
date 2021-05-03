@@ -19,16 +19,16 @@ The Function column is simply a brief description of the pin's use in the module
 | 7      | 5     |           | 05: SCL/RX | Expander 1 Pin 2               |
 | 8      |       | GND       | GND        | Ground                         |
 | 9      | 6     |           |            |                                |
-| 10     | 7     |           | AJ3        | Analogue Jack 4 (Bottom Right) |
+| 10     | 10    |           | AJ3        | Analogue Jack 4 (Bottom Right) |
 | 11     | 8     |           | 08: SDA/TX | Expander 2 Pin 1               |
 | 12     | 9     |           | 09: SCL/RX | Expander 2 Pin 2               |
 | 13     |       | GND       | GND        | Ground                         |
-| 14     | 10    |           | AJ4        | Analogue Jack 3 (Bottom Left)  |
-| 15     | 11    |           | AJ2        | Analogue Jack 2 (Top Right)    |
+| 14     | 7     |           | AJ4        | Analogue Jack 3 (Bottom Left)  |
+| 15     | 14    |           | AJ2        | Analogue Jack 2 (Top Right)    |
 | 16     | 12    |           | 12: SDA/TX | Expander 3 Pin 1               |
 | 17     | 13    |           | 13: SCL/RX | Expander 3 Pin 2               |
 | 18     |       | GND       | GND        | Ground                         |
-| 19     | 14    |           | AJ1        | Analogue Jack 1 (Top Left)     |
+| 19     | 11    |           | AJ1        | Analogue Jack 1 (Top Left)     |
 | 20     | 15    |           | B2         | Button 1 (Upper)               |
 | 21     | 16    |           | 16: SDA/TX | Expander 4 Pin 1               |
 | 22     | 17    |           | 17: SCL/RX | Expander 4 Pin 2               |
